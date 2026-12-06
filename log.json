@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-06T17:54:45.164Z",
+ "updated": "2026-12-06T17:54:46.595Z",
  "events": [
   {"id":"mw6sy8uwjr3yvp","at":"2026-11-07T19:34:28.952Z","by":"Dad","type":"child","value":{"name":"Elena","birthdate":"2026-03-21"}},
   {"id":"mw6tzpfrn2dwk2","at":"2026-11-07T20:03:36.711Z","by":"Dad","type":"tried","food":"spinach"},
@@ -54,6 +54,7 @@
   {"id":"mx6goj5pboh8nz","at":"2026-12-02T18:30:42.686Z","by":"Dad","type":"offered","food":"bison","date":"2026-12-02"},
   {"id":"mxc554hlrfut3b","at":"2026-12-06T17:54:18.491Z","by":"Dad","type":"offered","food":"applesauce","date":"2026-12-06"},
   {"id":"mxc556hbhbttbc","at":"2026-12-06T17:54:21.071Z","by":"Dad","type":"liking","food":"applesauce","value":"loved"},
-  {"id":"mxc55o073wadk6","at":"2026-12-06T17:54:43.783Z","by":"Dad","type":"offered","food":"chickpeas","date":"2026-12-06"}
+  {"id":"mxc55o073wadk6","at":"2026-12-06T17:54:43.783Z","by":"Dad","type":"offered","food":"chickpeas","date":"2026-12-06"},
+  {"id":"mxc55pblciy3oj","at":"2026-12-06T17:54:45.489Z","by":"Dad","type":"liking","food":"chickpeas","value":"liked"}
  ]
 }
