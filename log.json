@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-26T20:03:00.734Z",
+ "updated": "2027-01-02T01:28:51.016Z",
  "events": [
   {"id":"mw6sy8uwjr3yvp","at":"2026-11-07T19:34:28.952Z","by":"Dad","type":"child","value":{"name":"Elena","birthdate":"2026-03-21"}},
   {"id":"mw6tzpfrn2dwk2","at":"2026-11-07T20:03:36.711Z","by":"Dad","type":"tried","food":"spinach"},
@@ -60,6 +60,7 @@
   {"id":"mxnf85uaqprhrl","at":"2026-12-14T15:22:04.306Z","by":"Dad","type":"liking","food":"peanut","value":"loved"},
   {"id":"mxpd2a1nr96auu","at":"2026-12-15T23:57:02.941Z","by":"Dad","type":"offered","food":"bell-pepper","date":"2026-12-15"},
   {"id":"my4jqd7u7bh650","at":"2026-12-26T15:00:17.130Z","by":"Dad","type":"offered","food":"potato","date":"2026-12-26"},
-  {"id":"my4ujn7regb1rt","at":"2026-12-26T20:02:59.272Z","by":"Dad","type":"offered","food":"bread","date":"2026-12-26"}
+  {"id":"my4ujn7regb1rt","at":"2026-12-26T20:02:59.272Z","by":"Dad","type":"offered","food":"bread","date":"2026-12-26"},
+  {"id":"mydqtsdmzkn5bx","at":"2027-01-02T01:28:49.643Z","by":"Dad","type":"offered","food":"beef","date":"2027-01-01"}
  ]
 }
